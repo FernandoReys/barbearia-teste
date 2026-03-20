@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="css/style.css">
 
 <!-- PWA -->
-<link rel="manifest" href="manifest.json">
+<link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#d4af37">
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
@@ -20,7 +20,6 @@
 <body>
 
 <header>
-
 <h1>Barbearia Premium</h1>
 
 <nav>
@@ -29,33 +28,22 @@
 <a href="#">Sobre</a>
 <a href="#">Contato</a>
 </nav>
-
 </header>
 
-
 <section class="hero">
-
 <div class="overlay"></div>
 
 <div class="hero-content">
-
 <h2>Seu estilo começa aqui</h2>
-
 <p>Cortes modernos e atendimento premium</p>
-
 <a href="#" class="btn">Agendar Agora</a>
-
 </div>
-
 </section>
 
-
 <section class="servicos">
-
 <h2>Nossos Serviços</h2>
 
 <div class="cards">
-
 <div class="card">
 <h3>Corte</h3>
 <p>R$ 40</p>
@@ -70,30 +58,25 @@
 <h3>Corte + Barba</h3>
 <p>R$ 60</p>
 </div>
-
 </div>
-
 </section>
-
 
 <section class="sobre">
-
-<h2>Sobre a Barbearia</h2>
-
-<p>Profissionais experientes oferecendo o melhor estilo para você.</p>
-
+<h2>Sobre</h2>
+<p>Profissionais especializados para cuidar do seu estilo.</p>
 </section>
-
 
 <footer>
 <p>© 2026 Barbearia Premium</p>
 </footer>
 
-
-<!-- Service Worker -->
 <script>
 if ("serviceWorker" in navigator) {
-navigator.serviceWorker.register("sw.js");
+window.addEventListener("load", () => {
+navigator.serviceWorker.register("./sw.js")
+.then(() => console.log("Service Worker registrado"))
+.catch(err => console.log("Erro:", err));
+});
 }
 </script>
 

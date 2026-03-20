@@ -16,7 +16,7 @@ header{
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:20px 40px;
+padding:20px;
 background:black;
 }
 
@@ -55,31 +55,23 @@ z-index:1;
 }
 
 .hero h2{
-font-size:50px;
-margin-bottom:10px;
-}
-
-.hero p{
-margin-bottom:20px;
+font-size:40px;
 }
 
 .btn{
+display:inline-block;
+margin-top:20px;
 background:#d4af37;
 color:black;
 padding:12px 25px;
 border-radius:5px;
 text-decoration:none;
-font-weight:bold;
-}
-
-.btn:hover{
-background:#b8962e;
 }
 
 /* SERVIÇOS */
 
 .servicos{
-padding:60px;
+padding:50px;
 text-align:center;
 }
 
@@ -100,16 +92,13 @@ transition:0.3s;
 
 .card:hover{
 transform:translateY(-5px);
-background:#222;
 }
 
 /* SOBRE */
 
 .sobre{
-padding:60px;
+padding:50px;
 text-align:center;
-max-width:700px;
-margin:auto;
 }
 
 /* FOOTER */
@@ -118,19 +107,4 @@ footer{
 text-align:center;
 padding:20px;
 background:black;
-}
-
-/* RESPONSIVO */
-
-@media(max-width:768px){
-
-.hero h2{
-font-size:32px;
-}
-
-.cards{
-flex-direction:column;
-align-items:center;
-}
-
 }

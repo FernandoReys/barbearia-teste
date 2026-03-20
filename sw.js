@@ -1,3 +1,7 @@
-self.addEventListener("install", () => {
-console.log("App instalado");
+self.addEventListener("install", (event) => {
+self.skipWaiting();
+});
+
+self.addEventListener("activate", (event) => {
+console.log("Service Worker ativo");
 });
